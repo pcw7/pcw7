@@ -4,6 +4,7 @@
 # 안녕하세요 👋 박찬우입니다
 
 Vue.js·Node.js 기반 웹 서비스 개발 및 운영 경험을 바탕으로, React·Next.js·TypeScript로 역량을 넓혀가는 웹 개발자입니다.
+
 OCR 인식률 분석, 통계 페이지 등 데이터 기반으로 문제를 분석하고 개선하는 데 집중해왔습니다.
 
 </div>
@@ -53,16 +54,3 @@ OCR 인식률 분석, 통계 페이지 등 데이터 기반으로 문제를 분�
 | [ChangeMe](https://github.com/FRONT-END-BOOTCAMP-PLUS-4/change_me) | 2025.04 · 멋쟁이사자처럼 | 루틴 생성 및 습관 관리를 위한 플랫폼 | Next.js, TypeScript, SCSS, Zustand, Supabase |
 | [Shop](https://github.com/pcw7/react_commerce) | 2024.08 ~ 2024.09 · 항해99 | 상품 판매 및 구매 기능을 제공하는 커머스 서비스 (WebP 적용으로 이미지 용량 약 38% 감소) | React, Firebase, JavaScript |
 | [TravelMaker](https://github.com/pcw7/travelmaker) | 2022.05 ~ 2022.06 · 중앙정보처리학원 | 여행 계획 수립 및 여행 정보 공유 서비스 (**빅데이터융합 응용 SW 개발자 양성과정 최우수상**) | Java, Spring, Oracle |
-
-## 💼 경력
-
-**스마티소프트** (2022.09 ~ 2024.04, 1년 7개월) — Vue.js·Node.js 기반 OCR/ODR Web UI 및 운영 시스템 개발. 인식률 분석, 통계 페이지, 서버 자원 모니터링 등 데이터 기반 운영 도구 구축.
-
-## 📊 GitHub 통계
-
-<div align="center">
-
-![pcw7's GitHub stats](https://github-readme-stats.vercel.app/api?username=pcw7&show_icons=true&theme=default&hide_title=false)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pcw7&layout=compact)
-
-</div>
