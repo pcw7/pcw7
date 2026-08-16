@@ -5,8 +5,6 @@
 
 Vue.js·Node.js 기반 웹 서비스 개발 및 운영 경험을 바탕으로, React·Next.js·TypeScript로 역량을 넓혀가는 웹 개발자입니다.
 
-OCR 인식률 분석, 통계 페이지 등 데이터 기반으로 문제를 분석하고 개선하는 데 집중해왔습니다.
-
 </div>
 
 ## 🛠 기술 스택
@@ -43,7 +41,7 @@ OCR 인식률 분석, 통계 페이지 등 데이터 기반으로 문제를 분�
 
 | 프로젝트 | 기간 / 소속 | 설명 | 기술 |
 |---|---|---|---|
-| [GitGo](https://github.com/FRONT-END-BOOTCAMP-PLUS-4/git-go) | 2025.05 ~ 2025.06 · 멋쟁이사자처럼 | GitHub 커밋·PR 데이터를 기반으로 개발자의 회고 작성을 지원하는 서비스 (**프론트엔드 플러스 4기 최우수상**) | Next.js, TypeScript, TailwindCSS, Zustand, Prisma, PostgreSQL |
+| [GitGo](https://github.com/FRONT-END-BOOTCAMP-PLUS-4/git-go) | 2025.05 ~ 2025.06 · 멋쟁이사자처럼 | GitHub 커밋·PR 데이터를 기반으로 개발자의 회고 작성을 지원하는 서비스 | Next.js, TypeScript, TailwindCSS, Zustand, Prisma, PostgreSQL |
 | [ChangeMe](https://github.com/FRONT-END-BOOTCAMP-PLUS-4/change_me) | 2025.04 · 멋쟁이사자처럼 | 루틴 생성 및 습관 관리를 위한 플랫폼 | Next.js, TypeScript, SCSS, Zustand, Supabase |
-| [Shop](https://github.com/pcw7/react_commerce) | 2024.08 ~ 2024.09 · 항해99 | 상품 판매 및 구매 기능을 제공하는 커머스 서비스 (WebP 적용으로 이미지 용량 약 38% 감소) | React, Firebase, JavaScript |
-| [TravelMaker](https://github.com/pcw7/travelmaker) | 2022.05 ~ 2022.06 · 중앙정보처리학원 | 여행 계획 수립 및 여행 정보 공유 서비스 (**빅데이터융합 응용 SW 개발자 양성과정 최우수상**) | Java, Spring, Oracle |
+| [Shop](https://github.com/pcw7/react_commerce) | 2024.08 ~ 2024.09 · 항해99 | 상품 판매 및 구매 기능을 제공하는 커머스 서비스 | React, Firebase, JavaScript |
+| [TravelMaker](https://github.com/pcw7/travelmaker) | 2022.05 ~ 2022.06 · 중앙정보처리학원 | 여행 계획 수립 및 여행 정보 공유 서비스 | Java, Spring, Oracle |
