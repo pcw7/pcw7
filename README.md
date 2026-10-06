@@ -41,6 +41,7 @@ Vue.js·Node.js 기반 웹 서비스 개발 및 운영 경험을 바탕으로, R
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
+| [Lotto Stats](https://github.com/pcw7/lotto-stats) | 로또 당첨번호를 매주 자동 수집·분석해 번호별 통계와 패턴을 이론 확률과 비교하고, 가챠 추첨기로 번호를 뽑아 주는 웹페이지 ([바로가기](https://pcw7.github.io/lotto-stats/)) | Python, pandas, JavaScript, GitHub Actions, GitHub Pages |
 | [GitGo](https://github.com/FRONT-END-BOOTCAMP-PLUS-4/git-go) | GitHub 커밋·PR 데이터를 기반으로 개발자의 회고 작성을 지원하는 서비스 | Next.js, TypeScript, TailwindCSS, Zustand, Prisma, PostgreSQL |
 | [ChangeMe](https://github.com/FRONT-END-BOOTCAMP-PLUS-4/change_me) | 루틴 생성 및 습관 관리를 위한 플랫폼 | Next.js, TypeScript, SCSS, Zustand, Supabase |
 | [Shop](https://github.com/pcw7/react_commerce) | 상품 판매 및 구매 기능을 제공하는 커머스 서비스 | React, Firebase, JavaScript |
